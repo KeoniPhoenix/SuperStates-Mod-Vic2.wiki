@@ -8,6 +8,8 @@ Associate Team Members:
 
 Current Version: **0.01Alpha**
 
+Current Checksum: **XXXX**
+
 Mod Wiki Menu: (to be added later)
 * Changes from Vanilla Game
 * Mod Nations
