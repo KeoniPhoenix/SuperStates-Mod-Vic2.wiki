@@ -1,11 +1,12 @@
 Welcome to the SuperStates Mod for Victoria II wiki!
 
 Mod Team Leader:
-@KeoniPhoenix
+* @KeoniPhoenix
 
 Associate Team Members:
+* 
 
-Current Version: 0.01Alpha
+Current Version: **0.01Alpha**
 
 Mod Wiki Menu: (to be added later)
 * Changes from Vanilla Game
